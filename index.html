@@ -51,6 +51,24 @@
                 </li>
             </ul>
         </section>
+
+       <h2>Create an Account</h2>
+    <!-- Use POST for sensitive information like passwords -->
+    <form action="/submit-registration" method="POST">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
     </main>
+
+
 </body>
 </html>
