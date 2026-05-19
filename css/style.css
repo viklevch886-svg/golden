@@ -1,0 +1,22 @@
+@font-face{
+    font-family:'Montserrat';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf');
+    font-weight: 100 900;  
+}
+
+@font-face{
+    font-family:'Robot Slad';
+    src: url('../fonts/RobotoSlab-VariableFont_wght.ttf');
+    font-weight: 100 900;
+}
+
+body{
+    font-family: 'Montserrat';
+    margin: 0;
+    padding: 0;
+}
+
+.services-text{
+    font-family: 'Robot Slab';
+}
+
